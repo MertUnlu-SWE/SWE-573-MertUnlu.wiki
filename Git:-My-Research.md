@@ -1,5 +1,3 @@
-## Git: My Understanding and Notes
-
 ## What is Git?
 After watchhing some videos and doing research, I studied Git as a version control system. It’s a tool that helps you keep track of changes in your code. This way if you mess up or want to try something new, you can always go back to a previous version.
 
