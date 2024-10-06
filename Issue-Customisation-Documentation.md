@@ -54,6 +54,11 @@ The List of labels I created and how I use them:
   - **Color**: Light Green  
   - **When to Use**: Assign it to issues that can be addressed later or are not time-sensitive.
 
+- **`medium priority`**
+  - **Purpose**: For tasks that are important but not urgent.
+  - **Color**: Yellow
+  - **When to Use**: Assign it to issues that should be addressed now but not an emergency case.
+
 - **`question`**  
   - **Purpose**: Indicates that more information is needed.  
   - **Color**: Light Purple  
