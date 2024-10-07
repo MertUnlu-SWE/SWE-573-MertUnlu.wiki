@@ -28,3 +28,5 @@ This page focuses on walkthrough of the system requirements, questions for requi
 10. Would you prefer real-time collaboration features for conducting simultaneous research with other team members?
 
 ## Mockup for Nebra Sky Disk
+
+![Nebra Sky Disk Mockup Case](https://github.com/MertUnlu-SWE/SWE-573-MertUnlu/blob/main/Nebra%20Sky%20Disk/Nebra%20Sky%20Disk%20Mockup.png)
