@@ -1,6 +1,9 @@
 ## Overview
 This page focuses on walkthrough of the system requirements, questions for requirement elicitation and a mockup case scenario for the Nebra Sky Disc.
 
+## Nebra Sky Disc
+![Nebra Sky Disk](https://github.com/MertUnlu-SWE/SWE-573-MertUnlu/blob/main/Nebra%20Sky%20Disk/Nebra_sky_disc.jpg)
+
 ## Requirement Elicitation Questions
 
 ## Predicted Requirement Questions
