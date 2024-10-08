@@ -7,29 +7,21 @@ This page focuses on walkthrough of the system requirements, questions for requi
 ## Requirement Elicitation Questions
 
 ## Predicted Requirement Questions
-1. Do you need the system to display a visual representation of the Nebra Sky Disc, showing the sun, moon, and star positions?
-2. Would it be useful to include a timeline slider to navigate between different dates and see how celestial bodies were positioned?
-3. Is a comparison feature between the symbols on the disc and modern star maps required?
+1. Does the system need to identify and categorize the type of the object (e.g., disc, cylinder, sphere) based on its physical characteristics?
+2. Should the system determine the material composition of the object (e.g., bronze, iron, clay) and classify it accordingly?
+3. Is it required for the system to recognize and differentiate shape patterns (e.g., circular, elliptical) on the object for pattern matching?
 4. Should the system provide detailed descriptions and interpretations of each symbol on the disc?
-5. Do you expect to have a simulation that shows the movement of the sun and moon over the course of a year for historical analysis?
-6. Would you like the system to generate detailed reports based on the selected dates and symbol alignments?
-7. Is it necessary to integrate external data sources for more accurate historical astronomical data?
-8. Do you require an option to export findings and visualizations into formats like PDF or CSV?
-9. Would an interactive 3D model of the Nebra Sky Disc help in understanding its layout and structure?
-10. Should the system support collaboration features, allowing multiple users to share notes and findings?
+5. Should the system be able to identify and decode symbols on the object's surface to analyze their potential meanings (e.g., celestial bodies, numerical values)?
+6. Does the system need to detect and record the primary and secondary colors present on the object, taking into account potential surface degradation?
+7. Should the system measure and record the dimensions of the object (diameter, thickness, circumference) for scale comparison?
+8. Is it necessary for the system to calculate and store the object’s weight in grams and provide an estimation of its density?
+9. Does the system need to identify and compare repeating patterns on the object’s surface to detect potential symbolic or ritualistic meanings?
+10. Should the system analyze the object’s surface texture (e.g., smooth, coarse, ridged) and internal structure using 3D modeling techniques?
 
-## Uncertain Requirement Questions
-1. Would it be beneficial to add a feature that identifies potential ritualistic or religious significance based on the symbol alignments?
-2. Should the system allow users to add their own interpretations and compare them against existing theories?
-3. Would a guided tutorial on how to use the simulation tool be helpful for new users?
-4. Should there be a feature that highlights significant celestial events (e.g., eclipses, solstices) that might be reflected on the disc?
-5. Would you like the ability to overlay other ancient artifacts (e.g., stone carvings or other discs) to find correlations?
-6. Is it necessary to include an AI-based suggestion system that proposes possible meanings for unknown symbols?
-7. Would it be useful to incorporate a multi-language support system for international researchers?
-8. Should the system support integration with augmented reality (AR) to visualize the sky disc in a real-world context?
-9. Would a versioning system for tracking changes to interpretations or symbols be beneficial?
-10. Would you prefer real-time collaboration features for conducting simultaneous research with other team members?
+## Mockup Scenario for Nebra Sky Disk
+On a quiet evening, Mike was clearing out some overgrown bushes in his backyard when he stumbled upon a strange, round object half-buried in the dirt. The disc was made of metal, with mysterious symbols etched onto its surface. Curious but unsure what it was, Mike took a few pictures and posted them on a local community page with the caption: “Found this odd metal disc while cleaning my yard. Does anyone have any idea what it could be?”
 
-## Mockup for Nebra Sky Disk
+The post immediately sparked interest. People began flooding the comments with questions and theories: “Is it some kind of old coin?”, “Maybe an ancient decoration piece?”, and “Can you show a close-up of the symbols?” Fascinated by the growing discussion, Mike shared more details, noting that the disc felt heavy and looked really old. As the guesses and questions continued, more people jumped in with their own thoughts: “How big is it exactly?”, “Did you check if it’s magnetic?”, “Could it be related to some ancient civilization?” One user even asked, “Is there any specific pattern to the stars or symbols on it? If so, it might be a map!”
 
-![Nebra Sky Disk Mockup Case](https://github.com/MertUnlu-SWE/SWE-573-MertUnlu/blob/main/Nebra%20Sky%20Disk/Nebra%20Sky%20Disk%20Mockup.png)
+Intrigued by the various theories, Mike decided to upload a few more photos, including measurements and a detailed description of the symbols. The conversation turned into a mix of speculation and research, with people asking questions like: “What’s the weight of the disc?”, “Did you find any inscriptions or letters on the back?”, and even “Have you contacted a museum or an expert about this find?” By the end of the day, Mike’s simple post about his backyard discovery turned into a community-wide investigation, with everyone eager to uncover the true origin and purpose of the mysterious disc.
+
