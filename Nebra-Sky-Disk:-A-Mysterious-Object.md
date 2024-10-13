@@ -28,12 +28,12 @@ User Interactions: The Mysterium community responds with suggestions: “Could i
 
 Marking the Answer: After receiving feedback and more research, Mike concludes it could be the Nebra Sky Disc and marks the answer as “Solved.”
 
-Requirements Elicitation and Analysis
-Functional Requirements:
-User Accounts: Allow users to create accounts using email and password, with the option for anonymous posts.
-Posts: Users must be able to upload images, describe objects, and add characteristics like material, shape, and weight.
-Search: Users should search by keywords like object type, material, and tags.
-User Interactions: Users can comment and upvote answers, and the post creator can mark a solution as correct.
+## Requirements Elicitation and Analysis
+## Functional Requirements:
+1. User Accounts: Allow users to create accounts using email and password, with the option for anonymous posts.
+2. Posts: Users must be able to upload images, describe objects, and add characteristics like material, shape, and weight.
+3. Search: Users should search by keywords like object type, material, and tags.
+4. User Interactions: Users can comment and upvote answers, and the post creator can mark a solution as correct.
 
 ## Requirement Elicitation Questions
 1. Should the system allow users to upload and categorize objects by material, shape, and weight?
