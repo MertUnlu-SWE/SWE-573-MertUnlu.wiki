@@ -4,7 +4,7 @@ In my project, I created custom issue labels to organize and manage tasks more e
 ## Goals of Customizing Labels
 - **Organize Tasks**: Separate issues by type and priority.
 - **Increase Clarity**: Make it easier to identify bugs, enhancements, or documentation tasks.
-- **Improve Collaboration**: Encourage contributions by using labels like `help wanted` and `good first issue`.
+- **Improve Collaboration**: Encourage contributions by using labels like `help wanted`.
 
 ## List of Labels and Their Purposes
 The List of labels I created and how I use them:
