@@ -1,5 +1,3 @@
-# Home
-
 Welcome to the **SWE-573 Mysterium Project Wiki**! This wiki serves as a comprehensive guide for understanding the project, its structure, and its related research. Below you will find a detailed breakdown of the project along with categorized wiki pages to help you navigate effectively.
 
 ---
