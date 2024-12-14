@@ -19,20 +19,10 @@ The List of labels I created and how I use them:
   - **Color**: Dark Blue  
   - **When to Use**: Assign it to issues that involve changes to Wiki pages, or other project documentation.
 
-- **`duplicate`**  
-  - **Purpose**: Used when an issue already exists or has been reported.  
-  - **Color**: Gray  
-  - **When to Use**: Mark any issue that has already been filed with this label.
-
 - **`enhancement`**  
   - **Purpose**: For feature requests or improvements.  
   - **Color**: Green  
   - **When to Use**: Use this when planning to add a new feature or improve an existing one.
-
-- **`good first issue`**  
-  - **Purpose**: Indicates issues suitable for beginners.  
-  - **Color**: Purple  
-  - **When to Use**: Tag small and simple issues that newcomers can solve.
 
 - **`help wanted`**  
   - **Purpose**: Shows that external help is needed.  
@@ -64,11 +54,41 @@ The List of labels I created and how I use them:
   - **Color**: Light Purple  
   - **When to Use**: Use this label when clarification or additional details are required.
 
+- **`research`**  
+  - **Purpose**: Used when an issue requires a search beforehand.  
+  - **Color**: Blue  
+  - **When to Use**: Mark any issue that has needs a research with this label.
+
+- **`state: Done`**  
+  - **Purpose**: Used when an issue has been completed.  
+  - **Color**: Green  
+  - **When to Use**: Mark any issue that has already been completed with this label.
+
+- **`state: InProgress`**  
+  - **Purpose**: Used when an issue is being in progress.  
+  - **Color**: Yellow  
+  - **When to Use**: Mark any issue that is still going on with this label.
+
+- **`state: NotStarted`**  
+  - **Purpose**: Used when an issue has not been started yet.  
+  - **Color**: Pink  
+  - **When to Use**: Mark any issue that has not started with this label.
+
+- **`state: Started`**  
+  - **Purpose**: Used when an issue is started now.  
+  - **Color**: Blue  
+  - **When to Use**: Mark any issue that just started now with this label.
+
+- **`test`**  
+  - **Purpose**: Indicates that issue requires general testing.  
+  - **Color**: Brown  
+  - **When to Use**: Use this label when general testing is required.
+
 - **`wontfix`**  
   - **Purpose**: Shows that this issue will not be resolved.  
   - **Color**: Dark Gray  
   - **When to Use**: Use this for issues that are acknowledged but will not be addressed due to low impact or other reasons.
 
 ## How I Plan to Use These Labels
-- **Organize Tasks by Priority**: I will use the high priority and low priority labels to distinguish urgent issues from less important ones.
+- **Organize Tasks by Priority**: I will use the high priority, medium priority and low priority labels to distinguish urgent issues from less important ones.
 - **Separate Bugs and Features**: Using bug and enhancement will help me separate problems from feature development.
