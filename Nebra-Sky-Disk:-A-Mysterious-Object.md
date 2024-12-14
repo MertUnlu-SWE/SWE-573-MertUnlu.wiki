@@ -2,7 +2,7 @@
 This page focuses on walkthrough of the functional requirements, questions for requirement elicitation and a mockup case scenario for the Nebra Sky Disc.
 
 ## Nebra Sky Disc
-![Nebra Sky Disk](https://github.com/MertUnlu-SWE/SWE-573-MertUnlu/blob/main/Nebra%20Sky%20Disk/Nebra_sky_disc.jpg)
+![Nebra Sky Disk](https://raw.githubusercontent.com/MertUnlu-SWE/SWE-573-MertUnlu/main/ProjectMaterials/AssignmentFindMysteriousObject/Nebra_sky_disc.jpg)
 
 ## Mockup Scenario for Nebra Sky Disk
 User: Mike Johnson, a homeowner who enjoys gardening.
@@ -46,3 +46,16 @@ Marking the Answer: After receiving feedback and more research, Mike concludes i
 8. Would you like to allow users to mark their object as “Solved” after receiving satisfactory information?
 9. Should the system track object location or origin if provided?
 10. Would it be helpful to have the system automatically analyze object features (e.g., symbol recognition, material identification)?
+
+## Mockup Screens
+1. Login Page:
+![](https://raw.githubusercontent.com/MertUnlu-SWE/SWE-573-MertUnlu/main/ProjectMaterials/MockupScreens/Login%20Page.png)
+
+2. Main Page:
+![](https://raw.githubusercontent.com/MertUnlu-SWE/SWE-573-MertUnlu/main/ProjectMaterials/MockupScreens/Main%20Page.png)
+
+3. Post Creation Page:
+![](https://raw.githubusercontent.com/MertUnlu-SWE/SWE-573-MertUnlu/main/ProjectMaterials/MockupScreens/Post%20Creation.png)
+
+4. Post Detail Page:
+![](https://raw.githubusercontent.com/MertUnlu-SWE/SWE-573-MertUnlu/main/ProjectMaterials/MockupScreens/Post%20Detail.png)
