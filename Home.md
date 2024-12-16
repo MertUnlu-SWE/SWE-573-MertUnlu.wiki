@@ -43,7 +43,10 @@ The wiki is organized into categories for ease of navigation. Below is a list of
 ### 3. **Project-Specific Research**
    - [Nebra Sky Disk: A Mysterious Object](https://github.com/MertUnlu-SWE/SWE-573-MertUnlu/wiki/Nebra-Sky-Disk:-A-Mysterious-Object)
 
-### 4. **Technology Choices**
+### 4. **Project Requirements**
+   - [Mysterium Project Requirements](https://github.com/MertUnlu-SWE/SWE-573-MertUnlu/wiki/Mysterium-Project-Requirements)
+
+### 5. **Technology Choices**
    - [Python and Django: Why I Chose Them](https://github.com/MertUnlu-SWE/SWE-573-MertUnlu/wiki/Python-and-Django-&-Why-I-Chose-Them)
 
 ---
@@ -54,7 +57,8 @@ This wiki is structured to provide both technical insights and research context.
 1. **Start with the Research Pages:** Explore the [My Research](#1-my-research) section to understand the tools and technologies used in this project.
 2. **Refer to the Documentation:** Visit the [Documentation](#2-documentation) section for technical implementation details.
 3. **Learn About the Project's Inspiration:** Check the [Project-Specific Research](#3-project-specific-research) section for background information on the Nebra Sky Disk.
-4. **Understand Technology Decisions:** Visit the [Technology Choices](#4-technology-choices) section to see why Python Django was chosen for this project.
+4. **Analyze Project's Requirements:** Check the [Mysterium Project Requirements](https://github.com/MertUnlu-SWE/SWE-573-MertUnlu/wiki/Mysterium-Project-Requirements) section for seeing the gathered requirements for the project.
+5. **Understand Technology Decisions:** Visit the [Technology Choices](#4-technology-choices) section to see why Python Django was chosen for this project.
 
 ---
 
