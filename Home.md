@@ -49,7 +49,7 @@ The wiki is organized into categories for ease of navigation. Below is a list of
 ### 5. **Technology Choices**
    - [Python and Django: Why I Chose Them](https://github.com/MertUnlu-SWE/SWE-573-MertUnlu/wiki/Python-and-Django-&-Why-I-Chose-Them)
 
-### 6. **Project Cloning**
+### 6. **After Project Cloning**
    - [Project Cloned: What To Do](https://github.com/MertUnlu-SWE/SWE-573-MertUnlu/wiki/Project-Cloned:-What-To-Do)
 ---
 
