@@ -49,6 +49,8 @@ The wiki is organized into categories for ease of navigation. Below is a list of
 ### 5. **Technology Choices**
    - [Python and Django: Why I Chose Them](https://github.com/MertUnlu-SWE/SWE-573-MertUnlu/wiki/Python-and-Django-&-Why-I-Chose-Them)
 
+### 6. **Project Cloning**
+   - [Project Cloned: What To Do](https://github.com/MertUnlu-SWE/SWE-573-MertUnlu/wiki/Project-Cloned:-What-To-Do)
 ---
 
 ## How to Use this Wiki
@@ -59,6 +61,7 @@ This wiki is structured to provide both technical insights and research context.
 3. **Learn About the Project's Inspiration:** Check the [Project-Specific Research](#3-project-specific-research) section for background information on the Nebra Sky Disk.
 4. **Analyze Project's Requirements:** Check the [Mysterium Project Requirements](https://github.com/MertUnlu-SWE/SWE-573-MertUnlu/wiki/Mysterium-Project-Requirements) section for seeing the gathered requirements for the project.
 5. **Understand Technology Decisions:** Visit the [Technology Choices](#4-technology-choices) section to see why Python Django was chosen for this project.
+6. **Clone Project And Follow Wiki Page:** Visit the [Project Cloned: What To Do](https://github.com/MertUnlu-SWE/SWE-573-MertUnlu/wiki/Project-Cloned:-What-To-Do) section to follow and pay attention to requirements and warnings after downloading or cloning project
 
 ---
 
