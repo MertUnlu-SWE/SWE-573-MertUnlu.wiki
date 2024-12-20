@@ -1,7 +1,10 @@
 Welcome to the **SWE-573 Mysterium Project Wiki**! This wiki serves as a comprehensive guide for understanding the project, its structure, and its related research. Below you will find a detailed breakdown of the project along with categorized wiki pages to help you navigate effectively.
 
 ---
+Project Deliverable Report:
+[Mysterium](https://github.com/MertUnlu-SWE/SWE-573-MertUnlu/blob/main/Deliverables/Swe573%20Fall%202024%20-%20Final%20Project%20Report%20-%20Mert%20%C3%9Cnl%C3%BC.pdf)
 
+---
 ## About the Project
 
 **Mysterium** is a platform where users can share, explore and research mysterious and user-created objects. The goal is to create an engaging and dynamic web application built with Python Django, incorporating modern technologies such as Docker, Dockerhub, AWS RDS PostgreSQL, AWS S3 Bucket and Render for scalability and performance.
